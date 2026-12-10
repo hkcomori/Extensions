@@ -598,9 +598,10 @@
             "name": "YouTube Video Feed",
             "author": "Kevin Papst, Inverle",
             "description": "Embed YouTube feeds inside article content.",
-            "version": "1.5.0",
+            "version": "1.6.1",
             "entrypoint": "YouTube",
             "type": "user",
+            "compatibility": "1.29.0",
             "url": "https://github.com/FreshRSS/Extensions",
             "method": "git",
             "directory": "xExtension-YouTube"
